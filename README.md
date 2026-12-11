@@ -28,9 +28,11 @@ Desarrollador Backend Senior · Integraciones, APIs y Middleware
 Soy ingeniero en Informática (ITVO, 2015–2020) y actualmente curso la Maestría en Administración de Negocios en la UNID.
 Mi especialidad es la capa que conecta sistemas: diseñar y construir los servicios que hacen que plataformas como SAP, Salesforce y las pasarelas de pago se hablen entre sí de forma segura y confiable.
 Trayectoria en breve
-Macropay — Desarrollador Middleware Senior, de junio de 2022 a noviembre de 2026:
+Macropay — de junio de 2022 a noviembre de 2026: ingresé como Desarrollador Java Cloud Jr., ascendí a Backend SSR y llegué a Desarrollador Middleware Senior (1 año Jr., 1 año SSR y el resto Senior):
 Integraciones con SAP OData y Salesforce.
-Servicios serverless en AWS Lambda.
+Servicios serverless en AWS Lambda y migración de servicios de AWS Lambda a Amazon EC2, con APIs empaquetadas como imágenes Docker para su despliegue en EC2.
+Integración de pagos con Openpay.
+Por separado, diseñé e implementé el script de una actualización masiva de alrededor de 600,000 registros históricos, en lotes parametrizables de 4,000 con idempotencia.
 Liderazgo técnico de equipos de 3 a 8 personas, con revisión de código.
 Seguridad transaccional con tokens PASETO de expiración corta en una pasarela de pago.
 Grupo EFISYS — Antes pasé por el core bancario, así que el sector financiero es el terreno donde mejor me muevo.
@@ -87,10 +89,12 @@ Stack: NestJS · TypeScript · MuleSoft · SAP OData · Salesforce · AWS EKS ·
 Middleware e integraciones empresariales — Macropay · 2022–2026
 Servicios middleware que conectan los sistemas internos de Macropay con SAP y Salesforce, operando todos los días en producción.
 APIs y funciones serverless con Node.js, AWS Lambda y Serverless Framework.
-Integración de pagos con Openpay y migración de servicios de EC2 a Lambda.
+Migración de servicios de AWS Lambda a Amazon EC2, con APIs empaquetadas como imágenes Docker para su despliegue en EC2.
+Integración de pagos con Openpay.
+Por separado, script de actualización masiva de alrededor de 600,000 registros históricos, en lotes parametrizables de 4,000 con idempotencia.
 Búsquedas de clientes con OpenSearch y datos de formularios en DynamoDB.
 Mantenimiento del Panel de Macropay en C# y ASP.NET MVC, con Entity Framework y SQL Server.
-Stack: Node.js · AWS Lambda · Serverless Framework · MySQL · SQL Server · OpenSearch · DynamoDB
+Stack: Node.js · AWS Lambda · Amazon EC2 · Docker · Serverless Framework · MySQL · SQL Server · OpenSearch · DynamoDB
 
 Core bancario — Grupo EFISYS · 2019–2020
 Desarrollo sobre procesos de core bancario en Grupo EFISYS, mi primer acercamiento al sector financiero que hoy es mi especialidad.
@@ -120,6 +124,9 @@ Periodo
 Desarrollador Middleware Senior
 Macropay · Remoto
 jun 2022 a nov 2026
+Desarrollador web y móvil
+MassComunicación · Remoto
+dic 2020 a jun 2022
 Desarrollo de software
 Grupo EFISYS
 feb 2019 a nov 2020
@@ -131,13 +138,21 @@ Cananea
 2014 a 2018
 Desarrollador Middleware Senior · Macropay
 jun 2022 a nov 2026 · Remoto
+Ingresé como Desarrollador Java Cloud Jr., ascendí a Backend SSR y llegué a Desarrollador Middleware Senior: 1 año como Jr., 1 año como SSR y el resto como Senior.
 Integraciones con SAP OData y Salesforce a través de MuleSoft.
 Servicios serverless en AWS Lambda.
+Migración de servicios de AWS Lambda a Amazon EC2, con APIs empaquetadas como imágenes Docker para su despliegue en EC2.
+Configuré AWS WAF y AWS AppConfig para la seguridad y configuración de los servicios.
 Integración de pagos con Openpay.
-Migración de servicios de EC2 a Lambda.
+Por separado, diseñé e implementé el script de una actualización masiva de alrededor de 600,000 registros históricos, en lotes parametrizables de 4,000 con idempotencia, ejecutado y verificado en producción con el DBA.
 Mantenimiento del Panel en C# / ASP.NET MVC.
 Liderazgo técnico de grupos de 3 a 8 personas con revisión de código.
 También lideré la revisión técnica de las APIs MuleSoft de los proyectos de Lealtad y Cancelaciones contra el documento de diseño, junto al arquitecto.
+Desarrollador web y móvil · MassComunicación
+dic 2020 a jun 2022 · Remoto
+Mantenimiento y ampliación de la plataforma interna en PHP y Laravel, actualizando vistas e incorporando campos y reglas de negocio.
+Mantenimiento y desarrollo de nuevas funciones sobre la app móvil existente en Flutter, con la que los clientes consultan desde su teléfono la información registrada.
+Administración de la infraestructura en la nube y de los servidores de producción en AWS EC2, con direcciones IP elásticas y configuración de DNS/dominios, cuidando la disponibilidad, el despliegue y la continuidad operativa de las plataformas web.
 Desarrollo de software · Grupo EFISYS
 feb 2019 a nov 2020
 Procesos de core bancario para el sector financiero.
@@ -173,6 +188,8 @@ Cloud y datos
   <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white" alt="OpenSearch" />
   <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white" alt="AWS EKS" />
   <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="S3" />
+  <img src="https://img.shields.io/badge/AWS_WAF-DD344C?style=for-the-badge" alt="AWS WAF" />
+  <img src="https://img.shields.io/badge/AWS_AppConfig-FF9900?style=for-the-badge" alt="AWS AppConfig" />
   <img src="https://img.shields.io/badge/Azure_(básico)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure (básico)" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
