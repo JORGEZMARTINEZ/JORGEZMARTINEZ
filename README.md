@@ -24,9 +24,16 @@ Desarrollador Backend Senior · Integraciones, APIs y Middleware
   <a href="mailto:jorgezaratemartinez8@gmail.com"><img src="https://img.shields.io/badge/Email-jorgezaratemartinez8@gmail.com-D14836?style=flat&logo=gmail" alt="Correo de Jorge Zárate Martínez" /></a>
 </p>
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6&section=header" width="100%" alt="" /></div>
-Sobre mí
-Soy ingeniero en Informática (ITVO, 2015–2020) y actualmente curso la Maestría en Administración de Negocios en la UNID. Mi especialidad es la capa que conecta sistemas: diseñar y construir los servicios que hacen que plataformas como SAP, Salesforce y las pasarelas de pago se hablen entre sí de forma segura y confiable.
-En Macropay trabajé como Desarrollador Middleware Senior de junio de 2022 a noviembre de 2026: integraciones con SAP OData y Salesforce, servicios serverless en AWS Lambda, liderazgo técnico de equipos de 3 a 8 personas con revisión de código, y seguridad transaccional con tokens PASETO de expiración corta en una pasarela de pago. Antes pasé por el core bancario de Grupo EFISYS, así que el sector financiero es el terreno donde mejor me muevo.
+👨‍💻 Sobre mí
+Soy ingeniero en Informática (ITVO, 2015–2020) y actualmente curso la Maestría en Administración de Negocios en la UNID.
+Mi especialidad es la capa que conecta sistemas: diseñar y construir los servicios que hacen que plataformas como SAP, Salesforce y las pasarelas de pago se hablen entre sí de forma segura y confiable.
+Trayectoria en breve
+Macropay — Desarrollador Middleware Senior, de junio de 2022 a noviembre de 2026:
+Integraciones con SAP OData y Salesforce.
+Servicios serverless en AWS Lambda.
+Liderazgo técnico de equipos de 3 a 8 personas, con revisión de código.
+Seguridad transaccional con tokens PASETO de expiración corta en una pasarela de pago.
+Grupo EFISYS — Antes pasé por el core bancario, así que el sector financiero es el terreno donde mejor me muevo.
 const jorge = {
   rol: "Backend Senior / Middleware",
   experiencia: "7 años",
@@ -36,6 +43,7 @@ const jorge = {
   liderazgo: "equipos de 3 a 8 personas",
   estado: "abierto a oportunidades",
 };
+📊 Cifras
 Cifra
 Qué significa
 7
@@ -47,48 +55,100 @@ casos en la matriz de pruebas de la plataforma de Cancelaciones
 5,062
 variantes únicas en el catálogo del POS Papelería Laberinto
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6&section=header" width="100%" alt="" /></div>
-Proyectos reales
+🚀 Proyectos reales
+Proyecto
+Contexto
+Periodo / estado
+Plataforma de Cancelaciones
+Macropay
+2025
+Middleware e integraciones empresariales
+Macropay
+2022–2026
+Core bancario
+Grupo EFISYS
+2019–2020
+POS Papelería Laberinto
+Proyecto propio
+En marcha
+TraceFlow
+Proyecto propio
+Maquetación
+Boards
+GitHub
+2018
 Plataforma de Cancelaciones — Macropay · 2025
 Plataforma para cancelar ventas de contado, financiamientos y abonos, con devoluciones, cambios, reembolsos, autorizaciones de gerentes, cancelación contable en SAP y casos en Salesforce.
 Middleware en NestJS / TypeScript (CancellationService).
 Diseño de contratos JSON:API con MuleSoft y co-diseño del RAML y el flujo de la API junto al arquitecto.
 Seguridad con PASETO y Basic Auth; matriz de 45 casos de prueba validada con Postman.
-NestJS · TypeScript · MuleSoft · SAP OData · Salesforce · AWS EKS · S3
+Stack: NestJS · TypeScript · MuleSoft · SAP OData · Salesforce · AWS EKS · S3
+
 Middleware e integraciones empresariales — Macropay · 2022–2026
 Servicios middleware que conectan los sistemas internos de Macropay con SAP y Salesforce, operando todos los días en producción.
 APIs y funciones serverless con Node.js, AWS Lambda y Serverless Framework.
 Integración de pagos con Openpay y migración de servicios de EC2 a Lambda.
 Búsquedas de clientes con OpenSearch y datos de formularios en DynamoDB.
 Mantenimiento del Panel de Macropay en C# y ASP.NET MVC, con Entity Framework y SQL Server.
-Node.js · AWS Lambda · Serverless Framework · MySQL · SQL Server · OpenSearch · DynamoDB
+Stack: Node.js · AWS Lambda · Serverless Framework · MySQL · SQL Server · OpenSearch · DynamoDB
+
 Core bancario — Grupo EFISYS · 2019–2020
 Desarrollo sobre procesos de core bancario en Grupo EFISYS, mi primer acercamiento al sector financiero que hoy es mi especialidad.
-Core bancario · Sector financiero
+Stack: Core bancario · Sector financiero
+
 POS Papelería Laberinto — Proyecto propio · En marcha
-Punto de venta para una papelería real: funciona sin conexión (offline) y sincroniza cuando vuelve el internet. Su catálogo maestro concentra 5,062 variantes únicas de producto.
+Punto de venta para una papelería real: funciona sin conexión (offline) y sincroniza cuando vuelve el internet.
+Su catálogo maestro concentra 5,062 variantes únicas de producto.
 Aplicación de escritorio con Tauri e interfaz construida con Vite.
 Despliegue en Azure: Functions, PostgreSQL, Container Apps Jobs y Key Vault, con imágenes Docker.
 Base de datos local con SQLite y ORM Prisma.
-Tauri · TypeScript · Azure · PostgreSQL · SQLite · Prisma · Docker
+Stack: Tauri · TypeScript · Azure · PostgreSQL · SQLite · Prisma · Docker
+
 TraceFlow — Proyecto propio · Maquetación
 Maquetación de una herramienta B2B de cotizaciones y seguimiento de pedidos: el diseño de la interfaz y el flujo completo de pantallas, como base visual del producto.
-Interfaz web · B2B · Cotizaciones
+Stack: Interfaz web · B2B · Cotizaciones
+
 Boards — GitHub · 2018
 Repositorio público en mi cuenta de GitHub: «Proyecto Boards», uno de mis primeros proyectos de desarrollo, publicado en 2018.
 ➡️ Ver repositorio en GitHub
-La mayor parte de mi trabajo profesional —los servicios de Macropay, las integraciones con SAP y Salesforce y el punto de venta de Papelería Laberinto— vive en repositorios privados de empresa o de clientes, por lo que no aparece en mi GitHub público. En mi portafolio está descrito con el detalle que puedo compartir.
+Nota: La mayor parte de mi trabajo profesional —los servicios de Macropay, las integraciones con SAP y Salesforce y el punto de venta de Papelería Laberinto— vive en repositorios privados de empresa o de clientes, por lo que no aparece en mi GitHub público. En mi portafolio está descrito con el detalle que puedo compartir.
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6&section=header" width="100%" alt="" /></div>
-Experiencia
-Desarrollador Middleware Senior · Macropay — jun 2022 a nov 2026 · Remoto
-Integraciones con SAP OData y Salesforce a través de MuleSoft, servicios serverless en AWS Lambda, integración de pagos con Openpay, migración de servicios de EC2 a Lambda y mantenimiento del Panel en C# / ASP.NET MVC. Liderazgo técnico de grupos de 3 a 8 personas con revisión de código. También lideré la revisión técnica de las APIs MuleSoft de los proyectos de Lealtad y Cancelaciones contra el documento de diseño, junto al arquitecto.
-Desarrollo de software · Grupo EFISYS — feb 2019 a nov 2020
+💼 Experiencia
+Rol
+Empresa / institución
+Periodo
+Desarrollador Middleware Senior
+Macropay · Remoto
+jun 2022 a nov 2026
+Desarrollo de software
+Grupo EFISYS
+feb 2019 a nov 2020
+Soporte y sistemas
+IEEPCO
+hasta dic 2018
+Soporte técnico TI
+Cananea
+2014 a 2018
+Desarrollador Middleware Senior · Macropay
+jun 2022 a nov 2026 · Remoto
+Integraciones con SAP OData y Salesforce a través de MuleSoft.
+Servicios serverless en AWS Lambda.
+Integración de pagos con Openpay.
+Migración de servicios de EC2 a Lambda.
+Mantenimiento del Panel en C# / ASP.NET MVC.
+Liderazgo técnico de grupos de 3 a 8 personas con revisión de código.
+También lideré la revisión técnica de las APIs MuleSoft de los proyectos de Lealtad y Cancelaciones contra el documento de diseño, junto al arquitecto.
+Desarrollo de software · Grupo EFISYS
+feb 2019 a nov 2020
 Procesos de core bancario para el sector financiero.
-Soporte y sistemas · IEEPCO — hasta dic 2018
+Soporte y sistemas · IEEPCO
+hasta dic 2018
 Soporte de sistemas y tecnología en el instituto electoral de Oaxaca.
-Soporte técnico TI · Cananea — 2014 a 2018
+Soporte técnico TI · Cananea
+2014 a 2018
 Soporte TI y administración de un servidor local: el inicio de mi trayectoria en tecnología.
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6&section=header" width="100%" alt="" /></div>
-Habilidades
+🛠️ Habilidades
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,typescript,nestjs,python,cs,aws,azure,mysql,postgres,sqlite,docker,git,github,gitlab,postman,prisma,tauri,vite,graphql" alt="Node.js, TypeScript, NestJS, Python, C#, AWS, Azure, MySQL, PostgreSQL, SQLite, Docker, Git, GitHub, GitLab, Postman, Prisma, Tauri, Vite y GraphQL" /></a>
 </p>
@@ -137,18 +197,36 @@ Integraciones y herramientas
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </p>
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6&section=header" width="100%" alt="" /></div>
+🎓 Formación
 Formación
-Maestría en Administración de Negocios · UNID — en curso, desde may 2025
+Institución
+Periodo
+Maestría en Administración de Negocios
+UNID
+en curso, desde may 2025
+Ingeniería en Informática
+ITVO
+2015 a 2020
+Maestría en Administración de Negocios · UNID
+En curso, desde may 2025
 Formación en administración y auditoría, orientada a dar el salto a roles de liderazgo técnico y arquitectura de soluciones.
-Ingeniería en Informática · ITVO — 2015 a 2020
+Ingeniería en Informática · ITVO
+2015 a 2020
 Título y cédula profesional.
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6&section=header" width="100%" alt="" /></div>
+📬 Contacto
+Estoy abierto a roles de backend, middleware e integración —remotos o híbridos— y a proyectos de consultoría.
+Si mi perfil encaja con lo que buscas, escríbeme.
+Canal
 Contacto
-Estoy abierto a roles de backend, middleware e integración —remotos o híbridos— y a proyectos de consultoría. Si mi perfil encaja con lo que buscas, escríbeme.
-📧 jorgezaratemartinez8@gmail.com
+📧 Correo
+jorgezaratemartinez8@gmail.com
 💼 LinkedIn
-🐙 github.com/JORGEZMARTINEZ
-📱 +52 951 252 7516
+LinkedIn
+🐙 GitHub
+github.com/JORGEZMARTINEZ
+📱 Teléfono
++52 951 252 7516
 <div align="center">
 <a href="https://muse.ai/s/portafolio-jorge-zarate-xvxh6xhexd63xsxmxp/xHHUOKrL8afSGfZrXxIpWcMppmuSs8nCRm31hDwrI48">
   <img src="https://img.shields.io/badge/🌐_VER_MI_PORTAFOLIO_COMPLETO-Clic_aquí-0b6e5d?style=for-the-badge" alt="Ver mi portafolio completo" />
