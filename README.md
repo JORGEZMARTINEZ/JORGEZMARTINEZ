@@ -5,7 +5,7 @@
 <a href="https://readme-typing-svg.demolab.com/demo/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=1200&color=0B6E5D&center=true&vCenter=true&width=700&lines=Desarrollador+Backend+Senior;Integraciones+%C2%B7+APIs+REST+%C2%B7+Middleware;Node.js+%C2%B7+TypeScript+%C2%B7+AWS+Lambda;SAP+%C2%B7+Salesforce+%C2%B7+Openpay" alt="Desarrollador Backend Senior" /></a>
 </div>
 <div align="center">
-<img src="foto-profesional-jorge-zarate.jpg" width="200" alt="Foto profesional de Jorge Zárate Martínez" />
+<img src="https://github.com/JORGEZMARTINEZ.png" width="200" alt="Foto profesional de Jorge Zárate Martínez" />
 Jorge Zárate Martínez
 Desarrollador Backend Senior · Integraciones, APIs y Middleware
 📍 Oaxaca de Juárez, Oaxaca, México · Trabajo remoto · Abierto a oportunidades
